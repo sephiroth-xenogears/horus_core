@@ -1,0 +1,10 @@
+xsim.dir/
+.Xil/
+*.jou
+*.log
+*.pb
+*.wdb
+*.runs/
+*.cache/
+*.sim/
+*.hw/
